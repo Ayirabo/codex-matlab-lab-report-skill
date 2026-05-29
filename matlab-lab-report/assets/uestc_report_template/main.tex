@@ -1,0 +1,112 @@
+% !TeX program = XeLaTeX
+\documentclass[a4paper,12pt]{ctexart}
+\usepackage{pdfpages}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{array}
+\usepackage{indentfirst}
+\usepackage{amsmath}
+\usepackage{float}
+% 段落首行缩进
+\setlength{\parindent}{2em}
+
+% 标题格式稍微好看一点
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.8em}{}
+
+% 可以在这里改你的基本信息
+
+\begin{document}
+
+%========== 封面 / 头部信息 ==========%
+\includepdf[pages=-]{标准实验报告.pdf}
+
+\newpage
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.55\linewidth,clip,
+                 trim=1cm 3.5cm 1cm 5cm]{抬头.pdf}
+\end{figure}
+% 下方信息部分 间距可以自己调
+{\zihao{-3}\bfseries
+  \noindent
+  学生姓名：一二三
+  \hspace{0.5cm}
+  学\quad 号：2023010900000
+  \hspace{0.5cm}
+  指导教师：四五
+
+  \noindent
+  实验地点：研究院大楼 200
+  \hspace{0.1cm}
+  实验时间：12--13周\ 周二34\ 周五 34
+}
+
+%========== 正文部分 ==========%
+\section*{一、实验室名称：研究院大楼}
+
+\vspace{1em}
+
+\section*{二、实验项目名称：}
+
+\vspace{1em}
+
+\section*{三、实验学时：2}
+
+\vspace{1em}
+
+\section*{四、实验原理：}
+无
+\vspace{1em}
+
+\section*{五、实验目的：}
+无
+\vspace{1em}
+
+\section*{六、实验内容：}
+无
+\vspace{1em}
+
+\section*{七、实验器材（设备、元器件）：}
+无
+\vspace{1em}
+
+\section*{八、实验步骤：}
+% 按照你的实际操作过程，用条目或小节写清楚
+无
+\vspace{1em}
+
+\section*{九、实验数据及结果分析：}
+% 在这里放实验结果图（用 \includegraphics）并分析
+无
+\vspace{1em}
+
+\section*{十、实验结论：}
+% 概括本实验得到的主要结论、效果如何
+无
+\vspace{1em}
+
+\section*{十一、总结及心得体会：}
+% 写你对本实验内容、难点、收获的主观感受
+无
+\vspace{1em}
+
+\section*{十二、对本实验过程及方法、手段的改进建议：}
+% 如果有对实验内容、组织形式、评分方式等的建议，可写在这里
+无
+\vspace{1em}
+
+\section*{十三、思考题}%如不需要 可以删去
+无
+\vspace{3em}
+
+\begin{flushright}
+报告评分：\underline{\hspace{4cm}}\\[2em]
+指导教师签字：\underline{\hspace{4cm}}
+\end{flushright}
+
+\end{document}
